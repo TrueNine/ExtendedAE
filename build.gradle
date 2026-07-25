@@ -95,7 +95,7 @@ dependencies {
     implementation "org.appliedenergistics:guideme:21.1.1"
     jarJar(implementation ("de.mari_023:ae2wtlib_api:19.2.0") { transitive = false })
     compileOnly "curse.maven:applied-flux-965012:5614830"
-    compileOnly "dev.emi:emi-neoforge:1.1.10+1.21"
+    compileOnly "dev.emi:emi-neoforge:1.1.24+1.21.1"
     compileOnly "curse.maven:mega-cells-622112:6005043"
     compileOnly "curse.maven:jade-324717:5427817"
     compileOnly "me.shedaniel:RoughlyEnoughItems-neoforge:16.0.729"
@@ -120,7 +120,7 @@ dependencies {
     // setup Xei
     switch(use_Xei) {
         case "emi":
-            runtimeOnly "dev.emi:emi-neoforge:1.1.10+1.21"
+            runtimeOnly "dev.emi:emi-neoforge:1.1.24+1.21.1"
             break
         case "rei":
             runtimeOnly "me.shedaniel:RoughlyEnoughItems-neoforge:16.0.729"
